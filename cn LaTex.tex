@@ -1,0 +1,187 @@
+% !TEX TS-program = xelatex
+% !TEX encoding = UTF-8 Unicode
+% !Mode:: "TeX:UTF-8"
+
+\documentclass[letterpaper,11pt]{article}
+
+\usepackage{latexsym}
+\usepackage[empty]{fullpage}
+\usepackage{titlesec}
+\usepackage{marvosym}
+\usepackage[usenames,dvipsnames]{color}
+\usepackage{verbatim}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+\usepackage{fancyhdr}
+\usepackage{tabularx}
+\usepackage{fontspec} % 字体支持
+\usepackage{xeCJK} % 中文支持
+\setCJKmainfont{SimSun} % 设置中文字体为宋体
+\input{glyphtounicode}
+
+% 设置中文标点处理
+\XeTeXlinebreaklocale "zh"
+\XeTeXlinebreakskip = 0pt plus 1pt minus 0.1pt
+
+%----------FONT OPTIONS----------
+% 英文部分可以使用您喜欢的字体
+% \setmainfont{Times New Roman}
+% \setsansfont{Arial}
+
+\pagestyle{fancy}
+\fancyhf{} % clear all header and footer fields
+\fancyfoot{}
+\renewcommand{\headrulewidth}{0pt}
+\renewcommand{\footrulewidth}{0pt}
+
+% Adjust margins
+\addtolength{\oddsidemargin}{-0.5in}
+\addtolength{\evensidemargin}{-0.5in}
+\addtolength{\textwidth}{1in}
+\addtolength{\topmargin}{-.5in}
+\addtolength{\textheight}{1.0in}
+
+\urlstyle{same}
+
+\raggedbottom
+\raggedright
+\setlength{\tabcolsep}{0in}
+
+% Sections formatting
+\titleformat{\section}{
+  \vspace{-3pt}\scshape\raggedright\large
+}{}{0em}{}[\color{black}\titlerule \vspace{-2pt}]
+
+% Ensure that generate pdf is machine readable/ATS parsable
+\pdfgentounicode=1
+
+%-------------------------
+% Custom commands
+\newcommand{\resumeItem}[1]{
+  \item\small{
+    {#1 \vspace{-2pt}}
+  }
+}
+
+\newcommand{\resumeSubheading}[4]{
+  \vspace{-2pt}\item
+    \begin{tabular*}{0.97\textwidth}[t]{l@{\extracolsep{\fill}}r}
+      \textbf{#1} & #2 \\
+      \textit{\small#3} & \textit{\small #4} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubSubheading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \textit{\small#1} & \textit{\small #2} \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeProjectHeading}[2]{
+    \item
+    \begin{tabular*}{0.97\textwidth}{l@{\extracolsep{\fill}}r}
+      \small#1 & #2 \\
+    \end{tabular*}\vspace{-7pt}
+}
+
+\newcommand{\resumeSubItem}[1]{\resumeItem{#1}\vspace{-4pt}}
+
+\renewcommand\labelitemii{$\vcenter{\hbox{\tiny$\bullet$}}$}
+
+\newcommand{\resumeSubHeadingListStart}{\begin{itemize}[leftmargin=0.15in, label={}]}
+\newcommand{\resumeSubHeadingListEnd}{\end{itemize}}
+\newcommand{\resumeItemListStart}{\begin{itemize}}
+\newcommand{\resumeItemListEnd}{\end{itemize}\vspace{-5pt}}
+
+%-------------------------------------------
+%%%%%%  简历由此开始  %%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+
+\begin{document}
+
+%----------个人信息----------
+\begin{center}
+    \textbf{\Huge \scshape 孙家澍} \\ \vspace{8pt}
+    \small 778-697-9577 $|$ \href{mailto:g45sun@uwaterloo.ca}{\underline{g45sun@uwaterloo.ca}} $|$ 
+    \href{https://www.linkedin.com/in/jiashusun}{\underline{linkedin.com/in/jiashusun}}
+\end{center}
+
+
+%-----------教育背景-----------
+\section{教育背景}
+  \resumeSubHeadingListStart
+    \resumeSubheading
+      {滑铁卢大学}{加拿大安大略省滑铁卢市}
+      {\hspace{5pt}计算机科学学士}{2025年9月 -- 2030年4月（预计）}
+
+      \resumeSubSubheading
+      {}{\textit{累积平均分 (CGPA): 82.5\% $|$ 平均绩点 (GPA): 3.46/4.00}}
+      
+    \resumeItemListStart
+      % Increased spacing for readability
+      \setlength\itemsep{6pt}
+      
+      \resumeItem{\textbf{相关课程:} 算法设计与数据抽象 (C语言), 函数式编程 (Racket), 线性代数, 微积分}
+      \resumeItem{\textbf{能力培养:} 夯实了在\textbf{递归}、\textbf{数据抽象}、\textbf{手动内存管理}、\textbf{算法效率分析}及数学证明方面的坚实基础。}
+    \resumeItemListEnd
+    
+    \vspace{2pt}
+    \resumeSubSubheading
+      {}{\textit{校长卓越奖学金}}
+  \resumeSubHeadingListEnd
+
+%-----------专业技能-----------
+\section{专业技能}
+ \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{编程语言}{: \textbf{C} (过程式编程，手动内存管理), \textbf{Racket} (函数式模式，生成递归), \textbf{Bash} (Shell脚本与任务自动化)} \\
+     \vspace{6pt}
+     \textbf{开发工具}{: \textbf{Git} (版本控制), \textbf{Linux命令行} (导航，工具使用), \textbf{Visual Studio} (调试与追踪), VS Code, Github} \\
+     \vspace{6pt}
+     \textbf{核心概念}{: \textbf{算法设计} (排序，搜索), \textbf{抽象数据类型} (树，栈，队列), \textbf{软件开发生命周期} (SDLC), \textbf{单元测试}}
+    }}
+ \end{itemize}
+
+
+%-------------------------------------------
+
+%-----------工作与领导经验-----------
+\section{工作与领导经验}
+  \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {水上安全与项目协调员}{加拿大不列颠哥伦比亚省北温哥华}
+      {北温哥华休闲与文化委员会}{2024年9月 -- 2025年6月}
+      \resumeItemListStart
+        \setlength\itemsep{5pt} % Adds breathing room between bullets
+        \resumeItem{\textbf{风险管理与事件响应:} 监控高客流量的水上环境，主动识别运营风险，执行严格的安全规程以预防严重事故。}
+        \resumeItem{\textbf{团队协作:} 在动态团队中协作，解决时效性强的安全问题，运用清晰、具有策略性的沟通有效管理紧急情况。}
+        \resumeItem{\textbf{职业责任感:} 保持高度警惕和操作就绪状态，持有国家救生员 (NL) 认证及标准急救/心肺复苏 (CPR) 认证。}
+      \resumeItemListEnd
+      
+    \vspace{10pt} % Adds breathing room between jobs
+    
+    \resumeSubheading
+      {城市公园管理员 (志愿者领队)}{加拿大不列颠哥伦比亚省北温哥华}
+      {北温哥华市政府}{2022年6月 -- 2025年7月}
+      \resumeItemListStart
+        \setlength\itemsep{5pt} % Adds breathing room between bullets
+        \resumeItem{\textbf{领导力与指导:} 承担非正式的领导职责，培训新志愿者，协调小组任务，并在每周的运营中确保工作流程高效。}
+        \resumeItem{\textbf{责任感与可靠性:} 在三年内持续服务超过\textbf{600小时}，展现了高度的职业道德，执行了长期的环境修复项目。}
+        \resumeItem{\textbf{协作能力:} 与市政工作人员及多元化的志愿者团队合作，在团队环境中落实市政府指导的公园管理工作。}
+      \resumeItemListEnd
+
+  \resumeSubHeadingListEnd
+  
+%-----------个人简介与职业目标-----------
+\section{个人简介与职业目标}
+  \begin{itemize}[leftmargin=0.15in, label={}]
+    \small{\item{
+     \textbf{滑铁卢大学计算机科学专业一年级学生}，热切期望弥合学术理论与实际软件工程之间的差距。以\textbf{快速学习能力}获得认可，善于运用高效的学习方法迅速掌握新技术并适应复杂环境。
+     \vspace{8pt} \\
+     积极主动，希望凭借强烈的敬业精神和\textbf{中英双语母语能力}来解决现实世界的问题。寻求实习机会，旨在为开发团队贡献即时价值，同时将课堂所学转化为专业技能。
+    }}
+ \end{itemize}
+
+\end{document}
